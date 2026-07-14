@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Work+Sans:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: #1e1812;
+}
+
+.fc-display {
+  font-family: "Fraunces", serif;
+}
+
+.fc-body {
+  font-family: "Work Sans", sans-serif;
+}
